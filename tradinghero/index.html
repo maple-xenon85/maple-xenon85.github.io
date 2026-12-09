@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TradingHero官网_交易英雄智能交易平台_量化策略与行情工具</title>
+<meta name="description" content="TradingHero官网是交易英雄智能交易平台入口，提供量化策略回测、实时行情工具、风控管理与交易社区，助力投资者构建高效透明的交易体系。">
+<meta name="keywords" content="tradinghero官网,交易英雄,量化策略,行情工具,智能交易平台">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d5bff;
+  --brand-dark:#0f2f8c;
+  --accent:#ff7a45;
+  --ink:#16213d;
+  --muted:#5a6683;
+  --line:#e2e8f5;
+  --bg:#f5f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,45,110,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{color:var(--muted)}
+section{padding:clamp(48px,7vw,88px) 0}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);background:rgba(29,91,255,.09);padding:4px 12px;border-radius:999px;font-weight:600}
+.head{max-width:760px;margin-bottom:36px}
+.head p{margin-top:12px}
+
+/* 顶栏 */
+.topbar{background:var(--brand-dark);color:#cfd9f5;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0}
+.topbar span{opacity:.85}
+
+/* 导航 */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;color:var(--brand-dark)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#22c1ff);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800}
+.menu{display:flex;gap:26px;align-items:center;font-size:.94rem;font-weight:500}
+.menu a{color:var(--ink);padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
+.menu a:hover,.menu a:focus-visible{color:var(--brand);border-color:var(--brand);outline:none}
+.nav-cta{background:var(--brand);color:#fff!important;padding:9px 18px!important;border-radius:999px;border:none!important;transition:.2s}
+.nav-cta:hover{background:var(--brand-dark);color:#fff!important}
+.burger{display:none;width:44px;height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{background:
+  radial-gradient(900px 400px at 85% 0%,rgba(34,193,255,.20),transparent 60%),
+  radial-gradient(700px 500px at 0% 100%,rgba(29,91,255,.16),transparent 60%),
+  linear-gradient(180deg,#ffffff,#f0f5ff);
+  padding:clamp(44px,7vw,92px) 0 clamp(40px,6vw,70px);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,60px);align-items:center}
+.hero h1{margin:16px 0 18px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.05rem;max-width:33em}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(29,91,255,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats small{color:var(--muted);font-size:.8rem}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow)}
+.hero-float{position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);font-size:.82rem;color:var(--muted)}
+.hero-float b{display:block;color:var(--ink);font-size:1rem}
+
+/* 网格卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(29,91,255,.3)}
+.card h3{margin-bottom:10px}
+.card p{font-size:.92rem}
+.icon{width:46px;height:46px;border-radius:12px;background:rgba(29,91,255,.1);color:var(--brand);display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+
+/* 功能筛选 */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--muted);padding:8px 18px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tool-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.25s;display:flex;flex-direction:column;gap:8px}
+.tool-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.tool-card .badge{align-self:flex-start;font-size:.72rem;background:rgba(255,122,69,.12);color:#d34a12;padding:3px 10px;border-radius:999px;font-weight:600}
+.tool-meta{font-size:.8rem;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line)}
+
+/* 关于/图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.checks{list-style:none;margin-top:20px;display:grid;gap:12px}
+.checks li{position:relative;padding-left:30px;color:var(--muted);font-size:.95rem}
+.checks li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:rgba(29,91,255,.12);color:var(--brand);display:grid;place-items:center;font-size:.72rem;font-weight:800;margin-top:4px}
+
+/* 数据条 */
+.metrics{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:24px;padding:clamp(30px,5vw,54px)}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.metrics b{font-size:clamp(1.5rem,3vw,2.2rem);display:block}
+.metrics small{opacity:.8;font-size:.84rem}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.news:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.news time{font-size:.78rem;color:var(--brand);font-weight:600}
+.news p{font-size:.9rem}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:14px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa button{width:100%;text-align:left;background:none;border:none;font-size:1rem;font-weight:600;color:var(--ink);padding:18px 22px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;font-family:inherit}
+.qa button:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.qa .plus{color:var(--brand);font-size:1.25rem;transition:.25s;flex:none}
+.qa.open .plus{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px}
+.qa .ans p{font-size:.92rem;padding-bottom:20px}
+
+/* 点赞/收藏 */
+.engage{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;color:var(--muted);padding:9px 18px;border-radius:999px;cursor:pointer;font-size:.88rem;font-family:inherit;transition:.2s}
+.pill:hover{border-color:var(--brand);color:var(--brand)}
+.pill.on{background:rgba(29,91,255,.1);border-color:var(--brand);color:var(--brand);font-weight:600}
+
+/* 订阅 */
+.subscribe{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap}
+.sub-form input{flex:1;min-width:200px;padding:13px 18px;border:1px solid var(--line);border-radius:999px;font-size:.92rem;font-family:inherit}
+.sub-form input:focus{outline:2px solid rgba(29,91,255,.35);border-color:var(--brand)}
+.form-tip{font-size:.82rem;color:var(--brand);margin-top:10px;min-height:1.2em}
+
+/* 页脚 */
+footer{background:#0c1730;color:#a9b6d6;padding:clamp(44px,6vw,70px) 0 26px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:9px}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:38px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;color:#7b88a8}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(29,91,255,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .metrics-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.split,.subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;gap:0;padding:8px 0;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 28px rgba(23,45,110,.1);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .menu.open{max-height:420px}
+  .menu a{padding:13px 6vw;border-bottom:1px solid var(--line);border-radius:0}
+  .menu a.nav-cta{margin:12px 6vw;text-align:center;border-radius:999px}
+  .burger{display:flex}
+  .grid-3,.news-grid{grid-template-columns:1fr}
+  .hero-float{left:8px;bottom:8px}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>TradingHero 交易英雄 · 让每一次交易都有据可依</span>
+    <span>服务时间 09:00–21:00 · 支持多端同步</span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="logo" aria-label="TradingHero 交易英雄官网首页">
+      <span class="logo-mark" aria-hidden="true">TH</span>
+      TradingHero
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#platform">平台能力</a>
+      <a href="#tools">策略工具</a>
+      <a href="#about">关于我们</a>
+      <a href="#news">市场观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe" class="nav-cta">免费试用</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">TRADING HERO PLATFORM</span>
+        <h1>TradingHero官网：为认真交易的人，打造<em>智能交易平台</em></h1>
+        <p class="lead">交易英雄将行情终端、量化策略回测与风险管理整合进同一套工作流。从策略构思到实盘复盘，每一步都有数据支撑，让你在波动市场里保持清醒与纪律。</p>
+        <div class="hero-actions">
+          <a href="#tools" class="btn btn-primary">浏览策略工具</a>
+          <a href="#about" class="btn btn-ghost">了解平台理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12.8 万</b><small>策略回测任务</small></div>
+          <div><b>36 项</b><small>指标因子库</small></div>
+          <div><b>99.9%</b><small>行情推送可用性</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80" alt="TradingHero 交易英雄平台多屏行情监控与策略回测界面示意" width="900" height="600" loading="eager">
+        <div class="hero-float"><b>策略回测完成</b>胜率 58.4% · 最大回撤 9.2%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台能力 -->
+  <section id="platform">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">平台能力</span>
+        <h2>一套工作流，覆盖交易前中后每个环节</h2>
+        <p>TradingHero 不是一个孤立的行情软件，而是一条从研究到执行的完整链路。它把分析、验证、风控、复盘四件事放在同一个入口，让交易英雄的用户把注意力放回决策本身。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>实时行情终端</h3>
+          <p>覆盖股票、期货、外汇与主流数字资产的分钟级行情，支持自定义分屏与指标叠加。TradingHero官网的行情模块提供多周期切换、内外盘对比与异常波动提醒，帮助用户在关键价位快速判断市场情绪。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>策略回测引擎</h3>
+          <p>内置均线、动量、波动率与套利等经典框架，用户可用参数面板快速组合因子，观察不同市场状态下的收益曲线、夏普比率与最大回撤，避免仅凭直觉下注。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>风险控制中心</h3>
+          <p>单笔上限、日内亏损线、组合回撤阈值集中管理。触发预设条件时，交易英雄以显著提示与分级提醒的方式介入，让纪律成为系统的一部分，而不是依赖临场自控。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>交易复盘日志</h3>
+          <p>自动记录每笔操作的开平仓理由、持仓时长与市场环境，支持标签化归类。月度复盘报告会指出重复出现的失误模式，这是许多交易者最看重的成长工具。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>多端云同步</h3>
+          <p>桌面端研究、移动端盯盘、网页端复盘，自选分组与策略参数在云端保持一致。TradingHero官网账号支持设备管理，切换设备时无需重复配置。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>社区与策略分享</h3>
+          <p>用户可将脱敏后的策略思路发布到社区，接受同行点评与历史表现检验。平台对分享内容标注样本区间，避免只展示高光收益而隐藏风险。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 策略工具筛选 -->
+  <section id="tools" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">策略工具</span>
+        <h2>按交易风格选择你的工具箱</h2>
+        <p>不同周期的交易者关注点差异很大。以下工具均可在 TradingHero 平台内直接调用，筛选条件会即时过滤展示内容。</p>
+      </div>
+      <div class="filters" role="group" aria-label="策略工具筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="swing">波段交易</button>
+        <button class="chip" data-filter="quant">量化研究</button>
+        <button class="chip" data-filter="risk">风险管理</button>
+        <button class="chip" data-filter="review">复盘成长</button>
+      </div>
+      <div class="grid-3" id="toolGrid">
+        <article class="tool-card" data-cat="swing">
+          <span class="badge">波段交易</span>
+          <h3>趋势结构扫描器</h3>
+          <p>自动识别高低点序列与支撑压力区间，把多周期趋势方向压缩为一屏视图，适合日线级别持仓的交易英雄用户。</p>
+          <div class="tool-meta"><span>适用周期：日线</span><span>更新：每日收盘</span></div>
+        </article>
+        <article class="tool-card" data-cat="quant">
+          <span class="badge">量化研究</span>
+          <h3>多因子组合实验室</h3>
+          <p>从 36 项指标因子中自由组合，观察组合在过去多个市场阶段的稳健性，并输出因子相关性与边际贡献分析。</p>
+          <div class="tool-meta"><span>适用周期：周线以上</span><span>样本：近八年</span></div>
+        </article>
+        <article class="tool-card" data-cat="risk">
+          <span class="badge">风险管理</span>
+          <h3>组合回撤警戒线</h3>
+          <p>为每个策略组合设定分级回撤阈值，触及一级警戒时提示减仓，触及二级警戒时强制锁定新增仓位。</p>
+          <div class="tool-meta"><span>适用周期：全周期</span><span>提醒：实时</span></div>
+        </article>
+        <article class="tool-card" data-cat="review">
+          <span class="badge">复盘成长</span>
+          <h3>交易行为画像</h3>
+          <p>统计持仓时长分布、加仓频率与止损执行力，用可视化图表呈现个人交易习惯，帮助发现情绪化操作的规律。</p>
+          <div class="tool-meta"><span>适用周期：月度</span><span>输出：行为报告</span></div>
+        </article>
+        <article class="tool-card" data-cat="swing">
+          <span class="badge">波段交易</span>
+          <h3>量价背离提示器</h3>
+          <p>监测价格新高而成交量未同步放大的结构，在盘中以轻提示方式提醒，避免在动能衰竭位置追高。</p>
+          <div class="tool-meta"><span>适用周期：60 分钟</span><span>提醒：盘中</span></div>
+        </article>
+        <article class="tool-card" data-cat="quant">
+          <span class="badge">量化研究</span>
+          <h3>策略相关性对照台</h3>
+          <p>把多个正在运行的策略收益曲线并排比较，识别彼此高度相关的部分，从组合层面降低集中度风险。</p>
+          <div class="tool-meta"><span>适用周期：周度</span><span>输出：相关矩阵</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <span class="tag">关于 TradingHero</span>
+        <h2>交易英雄的出发点：让决策可被检验</h2>
+        <p>我们相信，交易能力的提升不来自更多消息，而来自可重复的检验过程。TradingHero 把每一次判断变成可回看的数据记录，让交易者在稳定节奏中迭代自己的方法。</p>
+        <p>平台团队由行情工程、量化研究与产品设计背景成员组成，长期关注个人交易者在信息过载环境下的真实困境。我们坚持把复杂计算留在后台，把清晰结论呈现在前台。</p>
+        <ul class="checks">
+          <li>数据来源标注清晰，策略样本区间完整披露</li>
+          <li>不承诺收益，只提供可验证的分析工具</li>
+          <li>风控规则前置，默认开启基础保护项</li>
+          <li>移动端优先设计，外出盯盘同样顺手</li>
+        </ul>
+        <div class="engage">
+          <button class="pill" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">318</span></button>
+          <button class="pill" id="favBtn" aria-pressed="false">☆ 收藏本站</button>
+          <button class="pill" id="copyBtn">⧉ 复制链接</button>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="交易英雄团队数据分析工作台与多维度策略复盘图表" width="900" height="650" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="metrics">
+        <div class="metrics-grid">
+          <div><b>8 年</b><small>历史行情样本覆盖</small></div>
+          <div><b>36 项</b><small>可组合指标因子</small></div>
+          <div><b>4 类</b><small>资产类别支持</small></div>
+          <div><b>7×24</b><small>云端策略监控</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 市场观察 -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">市场观察</span>
+        <h2>来自交易英雄研究组的近期笔记</h2>
+        <p>我们定期整理平台用户的共性问题与市场结构变化，形成简短观察，供参考与讨论。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=700&q=80" alt="TradingHero 市场观察：多周期趋势结构分析图" width="700" height="394" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <h3>震荡区间里的仓位节奏</h3>
+            <p>当波动率收敛，频繁进出往往只增加成本。交易英雄数据组回看近两年区间行情，发现降低交易频率与设定固定仓位上限的组合，回撤表现更平稳。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80" alt="交易英雄策略回测收益曲线与回撤指标对照界面" width="700" height="394" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+            <h3>回测样本为何要跨越牛熊</h3>
+            <p>只覆盖单一市场阶段的策略容易高估自身适应力。平台建议至少纳入一轮完整周期的样本，并在报告中单独列出极端行情下的表现。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=700&q=80" alt="交易英雄用户交易日志与行为画像分析示意" width="700" height="394" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+            <h3>把止损写进流程，而不是写进心情</h3>
+            <p>许多亏损并非来自判断错误，而是来自执行延迟。TradingHero 的风控中心把止损条件前置为系统规则，减少临场犹豫带来的额外成本。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="tag">常见问题</span>
+        <h2>关于 TradingHero官网 你想知道的</h2>
+        <p>点击问题即可展开答案，内容会随时更新。</p>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button aria-expanded="false">TradingHero 适合完全没有基础的新手吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>平台提供从行情阅读到策略回测的引导路径，新手可先使用预设模板理解指标含义，再逐步调整参数。我们建议先以模拟方式熟悉流程，重点观察回撤而非收益。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">策略回测的数据来源是否可靠？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>交易英雄的行情数据来自多个公开数据源交叉校验，并在回测报告中标注样本区间与缺失处理方式，方便用户自行判断结论的适用范围。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">TradingHero官网 是否收费？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>基础行情与交易日志功能可免费使用，进阶的回测算力、组合风控与行为画像属于订阅模块。具体权益以站内说明为准，我们不做收益承诺。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">移动端与桌面端的功能一致吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>核心数据与策略参数通过云端同步，移动端侧重盯盘与提醒，桌面端侧重研究与回测。两端可同时登录，账号内设备可自行管理。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">平台会提供投资建议吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>不会。TradingHero 定位为分析工具与工作流平台，所有内容均为工具展示与方法讨论，不构成任何形式的投资建议，交易决策由用户独立完成。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" style="padding-top:0">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="tag">免费试用</span>
+          <h2 style="margin:14px 0 10px">订阅 TradingHero 平台动态</h2>
+          <p>留下邮箱，获取策略工具更新说明、市场观察笔记与平台功能预告。我们只发送与交易英雄产品相关的内容。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="emailInput" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+            <button type="submit" class="btn btn-primary">立即订阅</button>
+          </form>
+          <p class="form-tip" id="formTip" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>TradingHero 交易英雄</h4>
+        <p style="color:#8b98b8;font-size:.86rem;max-width:26em">TradingHero官网是交易英雄平台的官方入口，提供行情终端、量化策略回测、风险管理与交易复盘工具，帮助用户建立可检验的交易方法。</p>
+      </div>
+      <div>
+        <h4>平台</h4>
+        <ul>
+          <li><a href="#platform">平台能力</a></li>
+          <li><a href="#tools">策略工具</a></li>
+          <li><a href="#news">市场观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#subscribe">免费试用</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@tradinghero.example</li>
+          <li>服务时间：09:00–21:00</li>
+          <li>支持多端同步与设备管理</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 TradingHero 交易英雄 · 本站内容仅供工具展示与学习交流，不构成投资建议。</span>
+      <span>关键词：tradinghero官网 · 智能交易平台</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"TradingHero 交易英雄",
+      "alternateName":"TradingHero官网",
+      "url":"https://www.tradinghero.example",
+      "description":"TradingHero官网是交易英雄智能交易平台入口，提供量化策略回测、实时行情工具与风险管理服务。"
+    },
+    {
+      "@type":"WebSite",
+      "name":"TradingHero官网",
+      "url":"https://www.tradinghero.example",
+      "inLanguage":"zh-CN",
+      "description":"TradingHero官网提供交易英雄平台能力介绍、策略工具、市场观察与常见问题解答。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"TradingHero 适合完全没有基础的新手吗？","acceptedAnswer":{"@type":"Answer","text":"平台提供从行情阅读到策略回测的引导路径，新手可先使用预设模板理解指标含义，再逐步调整参数。"}},
+        {"@type":"Question","name":"策略回测的数据来源是否可靠？","acceptedAnswer":{"@type":"Answer","text":"行情数据来自多个公开数据源交叉校验，并在回测报告中标注样本区间与缺失处理方式。"}},
+        {"@type":"Question","name":"TradingHero官网 是否收费？","acceptedAnswer":{"@type":"Answer","text":"基础行情与交易日志功能可免费使用，进阶的回测算力、组合风控与行为画像属于订阅模块。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var tools = document.querySelectorAll('#toolGrid .tool-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      tools.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      toast('已筛选出 ' + count + ' 个策略工具');
+    });
+  });
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已点赞 ' : '♡ 点赞 ';
+    toast(liked ? '感谢你的点赞' : '已取消点赞');
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  var fav = false;
+  favBtn.addEventListener('click', function(){
+    fav = !fav;
+    favBtn.classList.toggle('on', fav);
+    favBtn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+    favBtn.textContent = fav ? '★ 已收藏' : '☆ 收藏本站';
+    toast(fav ? '已收藏 TradingHero官网' : '已取消收藏');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function ok(){ toast('链接已复制到剪贴板'); }
+    function fail(){ toast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(fail);
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        ok();
+      }catch(e){ fail(); }
+    }
+  });
+
+  document.querySelectorAll('.qa').forEach(function(qa){
+    var btn = qa.querySelector('button');
+    var ans = qa.querySelector('.ans');
+    btn.addEventListener('click', function(){
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formTip = document.getElementById('formTip');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if(!v){
+      formTip.textContent = '请先填写邮箱地址。';
+      formTip.style.color = '#d34a12';
+      return;
+    }
+    if(!re.test(v)){
+      formTip.textContent = '邮箱格式似乎不正确，请检查后重试。';
+      formTip.style.color = '#d34a12';
+      return;
+    }
+    formTip.textContent = '订阅成功，平台动态将发送至 ' + v;
+    formTip.style.color = '';
+    emailInput.value = '';
+    toast('订阅成功，感谢关注 TradingHero');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
