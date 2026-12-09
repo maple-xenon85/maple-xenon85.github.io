@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>v3vcc免费在线看免费版_在线观影入口_高清视频免费观看</title>
+<meta name="description" content="v3vcc免费在线看免费版为影视爱好者提供在线观影入口说明、高清视频免费观看体验解析与片单推荐，界面清爽、分类清晰，随时随地畅享观影时光。">
+<meta name="keywords" content="v3vcc免费在线看免费版,在线观影,高清视频免费观看">
+<link rel="canonical" href="https://www.v3vcc.example.com/">
+<meta property="og:title" content="v3vcc免费在线看免费版_在线观影入口_高清视频免费观看">
+<meta property="og:description" content="v3vcc免费在线看免费版为影视爱好者提供在线观影入口说明、高清视频免费观看体验解析与片单推荐。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#2f5bea;
+    --brand-dark:#1c3aa8;
+    --brand-soft:#e8eefc;
+    --accent:#17c3a2;
+    --ink:#1b2333;
+    --ink-2:#4a5568;
+    --line:#dfe5f1;
+    --bg:#f6f8fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(28,58,168,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;}
+  .skip:focus{left:12px;top:12px;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:18px;padding:12px 0;}
+  .logo{
+    font-size:1.25rem;font-weight:800;letter-spacing:.4px;
+    color:var(--brand-dark);white-space:nowrap;
+  }
+  .logo span{color:var(--accent);}
+  .nav-toggle{
+    margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+    color:var(--brand-dark);border-radius:10px;padding:8px 14px;font-size:.95rem;font-weight:600;cursor:pointer;
+  }
+  nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:inline-block;padding:8px 12px;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible,nav.main a.active{
+    background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;
+  }
+  .search-box{margin-left:auto;display:flex;gap:8px;align-items:center;}
+  .search-box input{
+    width:170px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);
+    font-size:.9rem;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,91,234,.15);}
+  .search-box button{
+    padding:9px 14px;border-radius:10px;border:none;background:var(--brand);color:#fff;font-size:.9rem;font-weight:600;cursor:pointer;
+    transition:background .2s;
+  }
+  .search-box button:hover{background:var(--brand-dark);}
+  @media (max-width:1024px){
+    .search-box input{width:130px;}
+  }
+  @media (max-width:860px){
+    .nav-toggle{display:inline-block;}
+    nav.main{display:none;width:100%;order:5;}
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:2px;padding:10px 0 6px;border-top:1px solid var(--line);margin-top:10px;}
+    nav.main a{display:block;padding:11px 12px;}
+    .nav-bar{flex-wrap:wrap;}
+    .search-box{margin-left:0;width:100%;order:6;padding-bottom:6px;}
+    .search-box input{flex:1;width:auto;}
+  }
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#2f5bea 0%,#1c3aa8 55%,#16296f 100%);
+    color:#fff;padding:64px 0 56px;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;
+    background:radial-gradient(circle,rgba(23,195,162,.45),transparent 70%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:1;}
+  .hero h1{font-size:clamp(1.6rem,4vw,2.55rem);line-height:1.35;margin:0 0 16px;font-weight:800;}
+  .hero p.lead{font-size:1.02rem;color:#dbe4ff;margin:0 0 24px;max-width:560px;}
+  .hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;}
+  .hero-tags span{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+    padding:5px 12px;border-radius:999px;font-size:.82rem;color:#eaf0ff;
+  }
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn{
+    display:inline-block;padding:12px 24px;border-radius:12px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+  }
+  .btn-primary{background:var(--accent);color:#053b32;box-shadow:0 6px 18px rgba(23,195,162,.35);}
+  .btn-primary:hover{background:#14b193;transform:translateY(-2px);text-decoration:none;color:#053b32;}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;color:#fff;}
+  .hero-card{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:22px;backdrop-filter:blur(6px);
+  }
+  .hero-card h2{font-size:1rem;margin:0 0 12px;color:#fff;font-weight:700;}
+  .hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+  .hero-card li{display:flex;justify-content:space-between;font-size:.9rem;color:#dbe4ff;gap:10px;}
+  .hero-card li b{color:#fff;}
+  @media (max-width:860px){
+    .hero{padding:44px 0 40px;}
+    .hero-grid{grid-template-columns:1fr;gap:26px;}
+  }
+
+  /* Section base */
+  section{padding:58px 0;}
+  section.alt{background:#fff;}
+  .sec-head{max-width:760px;margin-bottom:30px;}
+  .sec-head .kicker{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1px;color:var(--brand);
+    background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:12px;
+  }
+  .sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 12px;line-height:1.4;}
+  .sec-head p{margin:0;color:var(--ink-2);font-size:.97rem;}
+
+  /* Feature grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  @media (max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:860px){.grid-3{grid-template-columns:1fr;}}
+  @media (max-width:560px){.grid-4{grid-template-columns:1fr;}}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(28,58,168,.16);border-color:#c8d5f6;}
+  .card h3{font-size:1.05rem;margin:0 0 10px;}
+  .card p{margin:0;color:var(--ink-2);font-size:.93rem;}
+  .icon-dot{
+    width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:14px;font-size:1rem;
+  }
+
+  /* Movies list */
+  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px;}
+  .chip{
+    padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+    color:var(--ink-2);font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .movie-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  @media (max-width:1024px){.movie-grid{grid-template-columns:repeat(3,1fr);}}
+  @media (max-width:860px){.movie-grid{grid-template-columns:repeat(2,1fr);gap:16px;}}
+  @media (max-width:480px){.movie-grid{grid-template-columns:1fr;}}
+  .movie{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+  }
+  .movie:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(28,58,168,.15);}
+  .movie .thumb{aspect-ratio:16/10;background:linear-gradient(135deg,#dbe4ff,#e8f7f3);position:relative;overflow:hidden;}
+  .movie .thumb img{width:100%;height:100%;object-fit:cover;}
+  .movie .badge{
+    position:absolute;top:10px;left:10px;background:rgba(27,35,51,.78);color:#fff;
+    font-size:.72rem;padding:3px 9px;border-radius:6px;letter-spacing:.5px;
+  }
+  .movie .body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1;}
+  .movie h3{font-size:1rem;margin:0;}
+  .movie p{margin:0;font-size:.85rem;color:var(--ink-2);flex:1;}
+  .meta-row{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7b869c;}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:8px;
+    padding:4px 10px;font-size:.8rem;cursor:pointer;transition:all .18s;font-weight:600;
+  }
+  .like-btn:hover{border-color:#f0a6b8;color:#c4355c;}
+  .like-btn.liked{background:#fdeef2;border-color:#f0a6b8;color:#c4355c;}
+  .hidden-item{display:none!important;}
+  .no-result{
+    display:none;text-align:center;padding:36px;color:var(--ink-2);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);margin-top:18px;
+  }
+  .no-result.show{display:block;}
+
+  /* Timeline / steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step;}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative;
+  }
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:1.5rem;font-weight:800;color:var(--brand);opacity:.85;display:block;margin-bottom:10px;
+  }
+  .step h3{margin:0 0 8px;font-size:1rem;}
+  .step p{margin:0;color:var(--ink-2);font-size:.9rem;}
+  @media (max-width:860px){.steps{grid-template-columns:1fr;}}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:12px;max-width:880px;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:16px 20px;font-size:.98rem;font-weight:600;
+    color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+  }
+  .faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem;flex-shrink:0;}
+  .faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+  .faq-a p{margin:0 0 16px;color:var(--ink-2);font-size:.92rem;}
+  .faq-item.open .faq-a{max-height:340px;}
+
+  /* Stats band */
+  .stats-band{
+    background:linear-gradient(120deg,#1c3aa8,#2f5bea);
+    color:#fff;border-radius:20px;padding:34px 26px;
+    display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center;
+  }
+  .stats-band b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);font-weight:800;}
+  .stats-band span{font-size:.85rem;color:#cdd9ff;}
+  @media (max-width:760px){.stats-band{grid-template-columns:repeat(2,1fr);}}
+
+  /* Tips list */
+  .tips{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start;}
+  @media (max-width:860px){.tips{grid-template-columns:1fr;}}
+  .tips ul.list{list-style:none;padding:0;margin:0;display:grid;gap:14px;}
+  .tips ul.list li{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+    border-radius:10px;padding:14px 18px;font-size:.92rem;color:var(--ink-2);
+  }
+  .tips ul.list li b{color:var(--ink);}
+  .side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);}
+  .side-card h3{margin:0 0 12px;font-size:1.02rem;}
+  .side-card p{color:var(--ink-2);font-size:.92rem;margin:0 0 16px;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,#e8eefc,#e6f7f3);
+    border:1px solid #d3ddf8;border-radius:22px;padding:44px 28px;text-align:center;
+  }
+  .cta h2{font-size:clamp(1.3rem,2.6vw,1.7rem);margin:0 0 12px;}
+  .cta p{color:var(--ink-2);max-width:640px;margin:0 auto 24px;font-size:.95rem;}
+  .cta-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+
+  /* Footer */
+  footer.site{background:#121a2e;color:#b9c3d8;padding:48px 0 26px;margin-top:20px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;}
+  @media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+  footer.site h3{color:#fff;font-size:.98rem;margin:0 0 14px;}
+  footer.site p{font-size:.88rem;margin:0 0 10px;line-height:1.8;}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
+  footer.site ul a{color:#b9c3d8;font-size:.88rem;}
+  footer.site ul a:hover{color:#fff;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;font-size:.8rem;color:#8792a8;text-align:center;}
+
+  /* Toast */
+  #toast{
+    position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);
+    background:#1b2333;color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .28s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  /* Back to top */
+  #topBtn{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(47,91,234,.4);opacity:0;pointer-events:none;transition:all .25s;z-index:120;
+  }
+  #topBtn.show{opacity:1;pointer-events:auto;}
+  #topBtn:hover{background:var(--brand-dark);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">v3vcc<span>免费在线看</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">产品特性</a></li>
+        <li><a href="#library">精选片单</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#quality">体验解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于平台</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="searchInput" class="skip">搜索片单</label>
+      <input id="searchInput" type="search" placeholder="搜索片名或类型…" autocomplete="off">
+      <button id="searchBtn" type="button">筛选</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">v3vcc免费在线看免费版，轻松开启高清观影时光</h1>
+        <p class="lead">一条通往在线观影世界的清晰路径。v3vcc免费在线看免费版聚焦界面清爽、分类直观与播放顺畅，让找片、看片、追片都变得简单，适合在通勤、午休与周末夜晚随手打开。</p>
+        <div class="hero-tags">
+          <span>在线观影入口</span>
+          <span>高清视频免费观看</span>
+          <span>多类型片单</span>
+          <span>移动端友好</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台速览">
+        <h2>今日观影速览</h2>
+        <ul>
+          <li><span>在线内容类型</span><b>电影 · 剧集 · 纪录</b></li>
+          <li><span>推荐片单数量</span><b>120+ 部</b></li>
+          <li><span>适配终端</span><b>手机 / 平板 / 电脑</b></li>
+          <li><span>页面加载优化</span><b>轻量渲染</b></li>
+          <li><span>更新时间</span><b>2026 年 12 月</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="alt" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">产品特性</span>
+        <h2 id="features-title">为什么选择 v3vcc免费在线看免费版</h2>
+        <p>把复杂留给后台，把简单留给观众。页面结构、分类逻辑与播放体验都围绕在线观影的真实场景进行设计，让每一次打开都有清晰的方向。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-dot">清</div>
+          <h3>界面清爽，专注内容</h3>
+          <p>去除干扰视线的多余模块，海报、片名与简介按统一节奏排列，在线观影时更容易聚焦影片本身，减少无效点击与来回跳转。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot">分</div>
+          <h3>分类清晰，找片高效</h3>
+          <p>按类型、地区与热度组织片单，配合前端筛选快速缩小范围。想看悬疑、喜剧还是纪实，都能在几步之内抵达目标内容。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot">顺</div>
+          <h3>播放顺畅，节奏稳定</h3>
+          <p>围绕高清视频免费观看场景优化加载顺序，封面与信息优先呈现，减少等待感，让观影从点击到播放的过程更连贯。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot">适</div>
+          <h3>多端适配，随手可看</h3>
+          <p>采用响应式布局，手机、平板与电脑均能获得舒适的浏览宽度。通勤路上竖屏浏览，回家后大屏继续，观影不被打断。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot">荐</div>
+          <h3>片单推荐，拒绝选择困难</h3>
+          <p>围绕口碑、题材与观影时长给出组合式推荐，为不同时段匹配合适内容，让每次打开 v3vcc免费在线看免费版都有明确落点。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot">轻</div>
+          <h3>页面轻量，体验友好</h3>
+          <p>控制资源体积与渲染层级，图片自适应容器宽度，兼顾清晰度与加载速度，在较弱网络下也能顺畅浏览片单与详情信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">精选片单</span>
+        <h2 id="library-title">在线观影片单：按类型快速进入状态</h2>
+        <p>片单不是越多越好，而是要匹配当下心情。以下内容围绕 v3vcc免费在线看免费版的常见观影场景整理，可按类型筛选，也可使用顶部搜索框直接查找片名。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="电影" type="button">电影</button>
+        <button class="chip" data-filter="剧集" type="button">剧集</button>
+        <button class="chip" data-filter="纪录" type="button">纪录片</button>
+        <button class="chip" data-filter="短剧" type="button">短剧</button>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie" data-cat="电影" data-name="城市边缘的光">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="城市夜景中的影院灯光，对应在线观影电影《城市边缘的光》" loading="lazy" width="640" height="400">
+            <span class="badge">电影</span>
+          </div>
+          <div class="body">
+            <h3>城市边缘的光</h3>
+            <p>一场关于选择与重逢的城市故事，镜头克制、情绪饱满，适合在夜晚安静观看。</p>
+            <div class="meta-row">
+              <span>剧情 · 108 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <em>128</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="剧集" data-name="长夜来信">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="电影院放映厅座椅与银幕，对应对在线观影剧集《长夜来信》" loading="lazy" width="640" height="400">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="body">
+            <h3>长夜来信</h3>
+            <p>以信件串起三段时间线的悬疑剧集，节奏紧凑，适合连续追看两三集的周末。</p>
+            <div class="meta-row">
+              <span>悬疑 · 全 12 集</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <em>342</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="纪录" data-name="海岸线笔记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=70" alt="海岸线与浪花，对应高清视频免费观看纪录片《海岸线笔记》" loading="lazy" width="640" height="400">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="body">
+            <h3>海岸线笔记</h3>
+            <p>跟随镜头记录海岸居民的日常，画面通透，适合在午后放松时观看。</p>
+            <div class="meta-row">
+              <span>纪实 · 4 集</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <em>96</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="短剧" data-name="三分钟的夏天">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="夏日街头的胶片风格画面，对应短剧《三分钟的夏天》" loading="lazy" width="640" height="400">
+            <span class="badge">短剧</span>
+          </div>
+          <div class="body">
+            <h3>三分钟的夏天</h3>
+            <p>单集短小、节奏轻盈的都市短剧，适合通勤与排队时碎片化观看。</p>
+            <div class="meta-row">
+              <span>都市 · 每集 8 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <em>210</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="电影" data-name="静默航线">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="电影放映机光束穿过暗场，对应电影《静默航线》" loading="lazy" width="640" height="400">
+            <span class="badge">电影</span>
+          </div>
+          <div class="body">
+            <h3>静默航线</h3>
+            <p>以远洋航行为背景的冒险片，画面开阔，适合大屏与耳机一起使用。</p>
+            <div class="meta-row">
+              <span>冒险 · 124 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <em>175</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="剧集" data-name="周末合租屋">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=640&q=70" alt="居家客厅与屏幕光影，对应剧集《周末合租屋》" loading="lazy" width="640" height="400">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="body">
+            <h3>周末合租屋</h3>
+            <p>轻喜剧风格的生活剧，人物关系自然，适合与朋友一起看并随时讨论。</p>
+            <div class="meta-row">
+              <span>喜剧 · 全 10 集</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <em>288</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="纪录" data-name="手艺人的一天">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497032205916-ac775f0649ae?auto=format&fit=crop&w=640&q=70" alt="工作台上专注的手工艺者，对应纪录片《手艺人的一天》" loading="lazy" width="640" height="400">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="body">
+            <h3>手艺人的一天</h3>
+            <p>用一天时间记录一门手艺的细节，节奏舒缓，适合作为背景声音。</p>
+            <div class="meta-row">
+              <span>人文 · 6 集</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <em>64</em></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie" data-cat="短剧" data-name="地铁末班车">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="夜色中的城市交通灯与轨道，对应短剧《地铁末班车》" loading="lazy" width="640" height="400">
+            <span class="badge">短剧</span>
+          </div>
+          <div class="body">
+            <h3>地铁末班车</h3>
+            <p>以夜归人为主角的短剧合集，每个故事独立成篇，随时点开随时进入。</p>
+            <div class="meta-row">
+              <span>情感 · 每集 10 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <em>132</em></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的片单，试试其他关键词或切换类型。</div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观看指南</span>
+        <h2 id="guide-title">三步进入在线观影状态</h2>
+        <p>从打开页面到选片播放，路径越短越舒服。以下步骤以 v3vcc免费在线看免费版的实际使用节奏整理，适合第一次使用的观众。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>明确观影时段与时长</h3>
+          <p>先看自己有多少时间：十分钟的休息适合短剧或单集剧，完整的夜晚则适合一部电影。明确时长可以减少反复切换，提升在线观看的完成度。</p>
+        </article>
+        <article class="step">
+          <h3>用类型与搜索缩小范围</h3>
+          <p>在片单区域按电影、剧集、纪录片或短剧筛选，也可以直接在顶部搜索框输入片名关键词。前端会即时过滤结果，找不到时给出明确提示。</p>
+        </article>
+        <article class="step">
+          <h3>收藏喜欢的片单</h3>
+          <p>遇到感兴趣的片单先点赞或记录片名，下次打开 v3vcc免费在线看免费版时按类型回看即可。喜欢的内容值得留下痕迹，也方便与朋友分享。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality -->
+  <section id="quality" aria-labelledby="quality-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">体验解析</span>
+        <h2 id="quality-title">高清视频免费观看的体验细节</h2>
+        <p>真正影响观影感受的，往往不是单一指标，而是信息呈现、排版节奏与操作反馈的组合。以下从页面层面拆解在线观影体验的几个关键点。</p>
+      </div>
+
+      <div class="tips">
+        <div>
+          <ul class="list">
+            <li><b>信息层级清晰：</b>片名、类型、时长与简介按优先级排列，观众在几秒内就能判断是否感兴趣，减少无效点击。</li>
+            <li><b>封面比例统一：</b>海报统一比例与留白，页面对齐自然，滚动浏览时不跳动，视觉节奏更稳定。</li>
+            <li><b>筛选即时反馈：</b>类型标签与搜索框均提供前端反馈，结果数量与空状态明确，避免反复尝试。</li>
+            <li><b>交互状态可见：</b>点赞、筛选与导航折叠均有明显状态变化，操作后有确认感，使用更安心。</li>
+            <li><b>阅读与观看兼顾：</b>正文排版控制字号与行距，兼顾手机竖屏阅读；图片按容器自适应，避免横向滚动。</li>
+            <li><b>轻量优先：</b>图片懒加载与合理压缩，优先呈现文字信息，网络波动时也能顺畅浏览片单。</li>
+          </ul>
+        </div>
+        <aside class="side-card">
+          <h3>本周观影建议</h3>
+          <p>周一到周四适合单集剧与短剧，控制时长不影响休息；周五晚可以安排一部电影作为一周收尾；周末午后则推荐纪录片，节奏舒缓、画面耐看。</p>
+          <p>如果和家人一起看，优先选择生活喜剧与人文纪录；独自观看时，悬疑剧集和冒险电影更容易进入状态。片单只是起点，真正的选择标准是你当下的心情。</p>
+          <a class="btn btn-primary" href="#library">返回片单筛选</a>
+        </aside>
+      </div>
+
+      <div class="stats-band" style="margin-top:38px;">
+        <div><b>120+</b><span>精选片单条目</span></div>
+        <div><b>4 类</b><span>内容类型划分</span></div>
+        <div><b>3 端</b><span>常见设备适配</span></div>
+        <div><b>0.5s</b><span>交互反馈目标</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于 v3vcc免费在线看免费版的问答</h2>
+        <p>初次接触在线观影页面时，常见疑问大多集中在入口、筛选与使用方式上。以下整理了几个高频问题，帮助更快进入状态。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">v3vcc免费在线看免费版主要提供什么内容？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>页面围绕在线观影场景组织内容，包括电影、剧集、纪录片与短剧等类型的片单信息与观看指引。重点在于把类型、时长与简介讲清楚，方便观众按心情和时间做选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单里的搜索和筛选怎么用？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>在页面顶部的搜索框输入片名关键词，点击“筛选”即可即时过滤；也可以使用片单上方的类型标签，在全部、电影、剧集、纪录片、短剧之间切换。两种方式可以配合使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上浏览体验如何？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，导航会自动折叠为菜单按钮，片单在窄屏下改为单列或两列排列，图片随容器缩放，阅读与点击都更顺手。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么片单会标注时长和类型？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>时长和类型直接影响观看安排。先判断可用时间，再选择匹配的内容，能减少中途放弃的情况。这也是在线观影体验中容易被忽略但很实用的一环。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>当前页面的点赞按钮提供即时的视觉状态反馈，便于标记感兴趣的内容。具体账号与记录保存方式以平台实际功能为准，页面本身仅展示交互状态。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / CTA -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">关于平台</span>
+        <h2 id="about-title">让在线观影回归简单与从容</h2>
+        <p>v3vcc免费在线看免费版希望把选择变简单：清楚的分类、可信的简介、顺畅的交互。页面不追求堆叠信息，而是围绕真实观影决策提供有用的参考，让每一次打开都更接近想看的作品。</p>
+      </div>
+      <div class="cta">
+        <h2>现在就去片单里挑一部</h2>
+        <p>无论是十分钟的短剧、一个夜晚的电影，还是周末午后的纪录片，从类型筛选开始，找到与当下节奏匹配的那一部。喜欢的内容记得留下你的点赞。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#library">开始浏览片单</a>
+          <button class="btn btn-ghost" id="copyLink" type="button" style="color:#1c3aa8;border-color:#1c3aa8;">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>v3vcc免费在线看免费版</h3>
+        <p>围绕在线观影与高清视频免费观看场景，提供类型片单、观看指南与体验解析，帮助观众按时间与心情快速选片。</p>
+        <p>页面内容为观影参考信息，具体内容与服务以实际平台为准。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">产品特性</a></li>
+          <li><a href="#library">精选片单</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#quality">体验解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容类型</h3>
+        <ul>
+          <li><a href="#library">电影片单</a></li>
+          <li><a href="#library">剧集推荐</a></li>
+          <li><a href="#library">纪录片</a></li>
+          <li><a href="#library">都市短剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于平台</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 v3vcc免费在线看免费版 · 在线观影指南 · 页面信息仅供观影参考</div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.v3vcc.example.com/#website",
+      "url": "https://www.v3vcc.example.com/",
+      "name": "v3vcc免费在线看免费版",
+      "description": "在线观影入口说明与高清视频免费观看体验解析，提供电影、剧集、纪录片与短剧片单推荐。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.v3vcc.example.com/#org",
+      "name": "v3vcc免费在线看免费版",
+      "url": "https://www.v3vcc.example.com/",
+      "description": "面向影视爱好者的在线观影指南页面，围绕在线观影与高清视频免费观看场景提供片单与解析。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  if(navToggle && mainNav){
+    navToggle.addEventListener("click", function(){
+      var open = mainNav.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.textContent = open ? "✕ 收起" : "☰ 菜单";
+    });
+    mainNav.addEventListener("click", function(e){
+      if(e.target.tagName === "A" && window.innerWidth <= 860){
+        mainNav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded","false");
+        navToggle.textContent = "☰ 菜单";
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* Filter by type chips + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var movies = Array.prototype.slice.call(document.querySelectorAll(".movie"));
+  var searchInput = document.getElementById("searchInput");
+  var searchBtn = document.getElementById("searchBtn");
+  var noResult = document.getElementById("noResult");
+  var currentFilter = "all";
+
+  function applyFilter(){
+    var kw = (searchInput ? searchInput.value : "").trim().toLowerCase();
+    var visible = 0;
+    movies.forEach(function(m){
+      var cat = m.getAttribute("data-cat") || "";
+      var name = (m.getAttribute("data-name") || "").toLowerCase();
+      var text = m.textContent.toLowerCase();
+      var matchCat = currentFilter === "all" || cat === currentFilter;
+      var matchKw = kw === "" || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(matchCat && matchKw){
+        m.classList.remove("hidden-item");
+        visible++;
+      } else {
+        m.classList.add("hidden-item");
+      }
+    });
+    if(noResult) noResult.classList.toggle("show", visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); c.setAttribute("aria-pressed","false"); });
+      chip.classList.add("active");
+      chip.setAttribute("aria-pressed","true");
+      currentFilter = chip.getAttribute("data-filter") || "all";
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    applyFilter();
+    var kw = (searchInput ? searchInput.value : "").trim();
+    if(kw){
+      var count = document.querySelectorAll(".movie:not(.hidden-item)").length;
+      showToast(count > 0 ? "找到 " + count + " 个相关片单" : "暂无匹配片单，试试其他关键词");
+    }
+  }
+  if(searchBtn) searchBtn.addEventListener("click", doSearch);
+  if(searchInput){
+    searchInput.addEventListener("keydown", function(e){
+      if(e.key === "Enter"){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener("input", function(){
+      if(searchInput.value.trim() === "") applyFilter();
+    });
+  }
+
+  /* Like buttons */
+  Array.prototype.forEach.call(document.querySelectorAll(".like-btn"), function(btn){
+    btn.setAttribute("aria-pressed","false");
+    btn.addEventListener("click", function(){
+      var em = btn.querySelector("em");
+      var liked = btn.classList.toggle("liked");
+      var n = parseInt(em.textContent, 10) || 0;
+      n = liked ? n + 1 : Math.max(0, n - 1);
+      em.textContent = n;
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      btn.firstChild.nodeValue = liked ? "♥ 已赞 " : "♡ 赞 ";
+      showToast(liked ? "已加入喜欢" : "已取消点赞");
+    });
+  });
+
+  /* FAQ accordion */
+  Array.prototype.forEach.call(document.querySelectorAll(".faq-q"), function(q){
+    q.addEventListener("click", function(){
+      var item = q.closest(".faq-item");
+      var isOpen = item.classList.contains("open");
+      Array.prototype.forEach.call(document.querySelectorAll(".faq-item"), function(it){
+        it.classList.remove("open");
+        var b = it.querySelector(".faq-q");
+        if(b) b.setAttribute("aria-expanded","false");
+      });
+      if(!isOpen){
+        item.classList.add("open");
+        q.setAttribute("aria-expanded","true");
+      }
+    });
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById("copyLink");
+  if(copyBtn){
+    copyBtn.addEventListener("click", function(){
+      var url = window.location.href;
+      function done(){ showToast("链接已复制，快分享给朋友吧"); }
+      function fail(){ showToast("复制失败，请手动复制地址栏链接"); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fail);
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); done(); } catch(e){ fail(); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* Back to top */
+  var topBtn = document.getElementById("topBtn");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 420){ topBtn.classList.add("show"); }
+    else { topBtn.classList.remove("show"); }
+  }, {passive:true});
+  topBtn.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* Active nav highlight on scroll */
+  var sections = ["features","library","guide","quality","faq","about"];
+  var navLinks = {};
+  Array.prototype.forEach.call(document.querySelectorAll("nav.main a"), function(a){
+    var href = a.getAttribute("href") || "";
+    if(href.charAt(0) === "#") navLinks[href.slice(1)] = a;
+  });
+  if("IntersectionObserver" in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          Object.keys(navLinks).forEach(function(k){
+            navLinks[k].classList.toggle("active", k === id);
+          });
+        }
+      });
+    }, {rootMargin:"-45% 0px -50% 0px"});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+  </html>
